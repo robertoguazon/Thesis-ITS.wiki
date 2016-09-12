@@ -40,13 +40,17 @@ _-sample codes below using Controllers.class_
 
 _-by the way the links below are directed to their controllers_
 ### Makers
-* [Lesson Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/LessonMakerController.java) - for making text and video lessons
-* [Practical Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/PracticalExerciseMakerController.java) - for making PracticalPrintExercise and PracticalReturnExercise
-* [Quiz Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/QuizExerciseMakerController.java)
+* [Lesson Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/LessonMakerController.java) - for making text and video lessons ![Text Lesson Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/TextLessonMaker.PNG) ![Video Lesson Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/VideoLessonMaker.PNG)
+* [Practical Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/PracticalExerciseMakerController.java) - for making PracticalPrintExercise and PracticalReturnExercise ![Practical Print Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/PracticalPrintExerciseMaker.PNG) ![Practical Return Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/PracticalReturnExerciseMaker.PNG)
+* [Quiz Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/QuizExerciseMakerController.java) ![Quiz Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/QuizExerciseMaker.PNG)
 
 ### Viewers
-* [Text Lesson Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/TextLessonViewerController.java)
-* [Video Lesson Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/VideoLessonViewerController.java)
-* [Quiz Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/QuizExerciseViewerController.java)
-* [Practical Print Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/PracticalPrintExerciseViewerController.java)
-* [Practical Return Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/PracticalReturnExerciseViewerController.java)
+* [Text Lesson Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/TextLessonViewerController.java) ![Text Lesson Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/TextLessonViewer.PNG)
+* [Video Lesson Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/VideoLessonViewerController.java) ![Video Lesson Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/VideoLessonViewer.PNG)
+* [Quiz Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/QuizExerciseViewerController.java) ![Quiz Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/QuizExerciseViewer.PNG)
+* [Practical Print Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/PracticalPrintExerciseViewerController.java) ![Practical Print Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/PracticalPrintExerciseViewer.PNG)
+* [Practical Return Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/PracticalReturnExerciseViewerController.java) ![Practical Return Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/PracticalReturnExerciseViewer.PNG)
+
+### Level
+-not finished, sample only
+![Level Dropdown](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/Level_DropDown.PNG)
