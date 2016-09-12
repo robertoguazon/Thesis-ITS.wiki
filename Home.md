@@ -21,7 +21,22 @@
 ***
 
 ## Views and Controllers
+### [Controllers](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/Controllers.java) - class with static methods for working on the controllers
+
+_-sample codes below using Controllers.class_
+* `Controllers.loadAll();` - loads all controllers, must be called before using any methods in this class
+* `Controllers.getNode(ControllerType.TEXT_LESSON_VIEWER, LessonDatabase.getTextLessonUsingLID("lid627925056887413"));` - getting parent node
+* `Controllers.view(ControllerType.TEXT_LESSON_VIEWER, parentNode, lesson[can be null]);` - Attaching the node to parentNode. Also, use null if its a maker and not a viewer  
+
+_-by the way the links below are directed to their controllers_
 ### Makers
 * [Lesson Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/LessonMakerController.java) - for making text and video lessons
 * [Practical Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/PracticalExerciseMakerController.java) - for making PracticalPrintExercise and PracticalReturnExercise
-* 
+* [Quiz Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/QuizExerciseMakerController.java)
+
+### Viewers
+* [Text Lesson Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/TextLessonViewerController.java)
+* [Video Lesson Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/VideoLessonViewerController.java)
+* [Quiz Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/QuizExerciseViewerController.java)
+* [Practical Print Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/PracticalPrintExerciseViewerController.java)
+* [Practical Return Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/PracticalReturnExerciseViewerController.java)
