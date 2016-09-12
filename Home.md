@@ -18,6 +18,10 @@
 * [PracticalPrintExercise](https://github.com/robertoguazon/Thesis-ITS/blob/master/RunTimeCompilation/src/main/java/com/westlyf/domain/exercise/practical/PracticalPrintExercise.java) - needs to print a specific output using System.out.println();
 * [PracticalReturnExercise](https://github.com/robertoguazon/Thesis-ITS/blob/master/RunTimeCompilation/src/main/java/com/westlyf/domain/exercise/practical/PracticalReturnExercise.java) - needs to make a method that accepts and returns specific parameters and values respectively
 
+
+### Miscellaneous
+* [User](https://github.com/robertoguazon/Thesis-ITS/blob/master/User/src/com/westlyf/user/User.java) - with history (keeps track of lesson views, score of exercises, and contains methods for score percentage)
+
 ***
 ##Databases
 * [LessonDatabase](https://github.com/robertoguazon/Thesis-ITS/blob/master/Database/src/com/westlyf/database/LessonDatabase.java)
