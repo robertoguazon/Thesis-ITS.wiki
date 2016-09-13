@@ -52,5 +52,5 @@ _-by the way the links below are directed to their controllers_
 * [Practical Return Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/PracticalReturnExerciseViewerController.java) ![Practical Return Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/PracticalReturnExerciseViewer.PNG)
 
 ### Level
--not finished, sample only
+_-not finished, sample only_
 ![Level Dropdown](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/Level_DropDown.PNG)
