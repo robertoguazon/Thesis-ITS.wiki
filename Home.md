@@ -34,6 +34,10 @@ _-you can get the lesson(s), exercise(s), exam(s) or etc. from each specific dat
 * `LessonDatabase.getTextLessonsUsingTagsExactly("sample,test,")` - returns an **ArrayList** of matches (matches all tags)
 * `LessonDatabase.getTextLessonsUsingTagsContains("sample", "test")` - returns an **ArrayList** of matches (contains some of the tags)
 
+_-you can store the lesson, exercise, exam or etc. from each specific databases using the following:_
+* `LessonDatabase.storeData(textLesson);` or `LessonDatabase.storeData(videoLesson)`
+* `ExerciseDatabase.storeData(quizExercise);` or `ExerciseDatabase.storeData(practicalPrintExercise)` - you can store exercises to lesson database since **Exercise.class** extends **Lesson.class**
+
 ***
 
 ## Views and Controllers
