@@ -46,7 +46,7 @@ _-you can store the lesson, exercise, exam or etc. from each specific databases 
 _-sample codes below using Controllers.class_
 * `Controllers.loadAll();` - loads all controllers, must be called before using any methods in this class
 * `Controllers.getNode(ControllerType.TEXT_LESSON_VIEWER, LessonDatabase.getTextLessonUsingLID("lid627925056887413"));` - getting parent node
-* `Controllers.view(ControllerType.TEXT_LESSON_VIEWER, parentNode, lesson[can be null]);` - Attaching the node to parentNode. Also, use null if its a maker and not a viewer  
+* `Controllers.view(ControllerType.TEXT_LESSON_VIEWER, parentNode, lesson[can be null]);` - attaching the node to parentNode. Also, use null only if its a maker and not a viewer as this will set the lesson to the specified viewer.  
 
 _-by the way the links below are directed to their controllers_
 ### Makers
