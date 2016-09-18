@@ -17,7 +17,7 @@
 * [PracticalExercise](https://github.com/robertoguazon/Thesis-ITS/blob/master/RunTimeCompilation/src/main/java/com/westlyf/domain/exercise/practical/PracticalExercise.java) - base class for all types of practical exercises
 * [PracticalPrintExercise](https://github.com/robertoguazon/Thesis-ITS/blob/master/RunTimeCompilation/src/main/java/com/westlyf/domain/exercise/practical/PracticalPrintExercise.java) - needs to print a specific output using System.out.println();
 * [PracticalReturnExercise](https://github.com/robertoguazon/Thesis-ITS/blob/master/RunTimeCompilation/src/main/java/com/westlyf/domain/exercise/practical/PracticalReturnExercise.java) - needs to make a method that accepts and returns specific parameters and values respectively
-
+* [VideoPracticalExercise](https://github.com/robertoguazon/Thesis-ITS/blob/master/Exercise/src/com/westlyf/domain/exercise/mix/VideoPracticalExercise.java) - mix of Video Lesson and Practical Exercise
 
 ### Miscellaneous
 * [User](https://github.com/robertoguazon/Thesis-ITS/blob/master/User/src/com/westlyf/user/User.java) - with history (keeps track of lesson views, score of exercises, and contains methods for score percentage)
@@ -53,6 +53,7 @@ _-by the way the links below are directed to their controllers_
 * [Lesson Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/LessonMakerController.java) - for making text and video lessons ![Text Lesson Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/TextLessonMaker.PNG) ![Video Lesson Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/VideoLessonMaker.PNG)
 * [Practical Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/PracticalExerciseMakerController.java) - for making PracticalPrintExercise and PracticalReturnExercise ![Practical Print Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/PracticalPrintExerciseMaker.PNG) ![Practical Return Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/PracticalReturnExerciseMaker.PNG)
 * [Quiz Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/QuizExerciseMakerController.java) ![Quiz Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/QuizExerciseMaker.PNG)
+* [Video Practical Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/VideoPracticalExerciseMakerController.java) ![Video Practical Exercise Maker](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/VideoPracticalExerciseMaker.PNG)
 
 ### Viewers
 * [Text Lesson Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/TextLessonViewerController.java) ![Text Lesson Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/TextLessonViewer.PNG)
@@ -60,6 +61,7 @@ _-by the way the links below are directed to their controllers_
 * [Quiz Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/QuizExerciseViewerController.java) ![Quiz Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/QuizExerciseViewer.PNG)
 * [Practical Print Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/PracticalPrintExerciseViewerController.java) ![Practical Print Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/PracticalPrintExerciseViewer.PNG)
 * [Practical Return Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/controller/PracticalReturnExerciseViewerController.java) ![Practical Return Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/PracticalReturnExerciseViewer.PNG)
+* Video Practical Exercise Viewer - no controllers are needed for this one. However Video Lesson Viewer controller and Practical Exercise controllers are used. ![Video Practical Exercise Viewer](https://github.com/robertoguazon/Thesis-ITS/blob/master/documentation/pictures/VideoPracticalExerciseViewer.PNG)
 
 ### [Level](https://github.com/robertoguazon/Thesis-ITS/blob/master/Lesson/src/com/westlyf/domain/lesson/Level.java)
 _-not finished, sample only_
